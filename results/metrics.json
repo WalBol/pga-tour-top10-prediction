@@ -1,0 +1,90 @@
+{
+  "split": "temporal",
+  "rows": 35678,
+  "train_rows": 32051,
+  "test_rows": 3627,
+  "test_season": 2022,
+  "features": [
+    "prev_sg_putt",
+    "prev_sg_arg",
+    "prev_sg_app",
+    "prev_sg_ott",
+    "prev_sg_t2g",
+    "course_sg_t2g",
+    "course_experience",
+    "course_scoring",
+    "player_top10_rate",
+    "purse",
+    "is_no_cut"
+  ],
+  "best_model": "Logistic Regression",
+  "best_params": {
+    "C": "10.0"
+  },
+  "results": [
+    {
+      "model": "Logistic Regression",
+      "accuracy": 0.7579266611524677,
+      "precision": 0.18823529411764706,
+      "recall": 0.45977011494252873,
+      "f1": 0.2671118530884808,
+      "roc_auc": 0.6851042685427643,
+      "avg_precision": 0.22253320587839392,
+      "tn": 2589,
+      "fp": 690,
+      "fn": 188,
+      "tp": 160,
+      "top_hit_rate": 0.271875,
+      "top_base_rate": 0.11590146744366982,
+      "top_lift": 2.3457425172993265
+    },
+    {
+      "model": "Random Forest",
+      "accuracy": 0.8309897987317342,
+      "precision": 0.21258134490238612,
+      "recall": 0.28160919540229884,
+      "f1": 0.242274412855377,
+      "roc_auc": 0.6754442236033554,
+      "avg_precision": 0.20653438274981434,
+      "tn": 2916,
+      "fp": 363,
+      "fn": 250,
+      "tp": 98,
+      "top_hit_rate": 0.228125,
+      "top_base_rate": 0.11590146744366982,
+      "top_lift": 1.968266709917826
+    },
+    {
+      "model": "XGBoost",
+      "accuracy": 0.44168734491315137,
+      "precision": 0.12041647804436396,
+      "recall": 0.764367816091954,
+      "f1": 0.208056315995307,
+      "roc_auc": 0.6425923588983184,
+      "avg_precision": 0.17376194149031676,
+      "tn": 1336,
+      "fp": 1943,
+      "fn": 82,
+      "tp": 266,
+      "top_hit_rate": 0.21249999999999997,
+      "top_base_rate": 0.11590146744366982,
+      "top_lift": 1.8334539215672896
+    },
+    {
+      "model": "Baseline (majority class)",
+      "accuracy": 0.9040529363110008,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "roc_auc": 0.5,
+      "avg_precision": 0.09594706368899918,
+      "tn": 3279,
+      "fp": 0,
+      "fn": 348,
+      "tp": 0,
+      "top_hit_rate": null,
+      "top_base_rate": null,
+      "top_lift": null
+    }
+  ]
+}

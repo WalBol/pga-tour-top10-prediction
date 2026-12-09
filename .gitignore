@@ -1,0 +1,16 @@
+# Raw data is downloaded separately (see data/README.md)
+data/*.csv
+!data/README.md
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
