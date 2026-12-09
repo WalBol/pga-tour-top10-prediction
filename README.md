@@ -55,7 +55,7 @@ the model ranks highest for an event, how many actually finished top 10?
    The first version of this project reported AUC 0.804 — largely inflated by one
    column (see [Leakage audit](#leakage-audit)). After removing it and switching
    to a temporal holdout, the honest AUC is 0.685.
-3. **A simple linear model beats gradient boosting here.** With ~32k rows and 10
+3. **A simple linear model beats gradient boosting here.** With ~32k rows and 11
    well-scaled features there is little nonlinear structure left to exploit, and
    the logistic model ranks players best while staying interpretable.
 4. **The 0.5 threshold is not the product.** XGBoost's `scale_pos_weight` shifts
